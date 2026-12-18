@@ -85,8 +85,8 @@ Please see our [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on how to get
 <!-- TRAFFIC-STATS-START -->
 | Metric | Total | Unique |
 |--------|------:|-------:|
-| 👁️ Views  | 2011  | 897  |
-| 📦 Clones | 3065  | 1629  |
+| 👁️ Views  | 2018  | 900  |
+| 📦 Clones | 3320  | 1637  |
 
 *Cumulative since tracking began · updated daily*
 <!-- TRAFFIC-STATS-END -->
